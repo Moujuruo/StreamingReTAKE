@@ -1,0 +1,75 @@
+{
+  "schema_version": 2,
+  "description": "Generic annotation-free information needs in a category-balanced paraphrase-control template",
+  "template_design": {
+    "purpose": "Hold the distribution of surface forms constant across categories so within-versus-between overlap isolates information-need semantics.",
+    "templates": [
+      "Identify the {information_need} visible in the video.",
+      "What {information_need} can be seen in the video?",
+      "Describe the {information_need} shown throughout the video."
+    ]
+  },
+  "categories": [
+    {
+      "key": "objects_people",
+      "display_name": "Objects and people",
+      "information_need": "people and objects",
+      "prompts": [
+        {"id": "objects_people_p1", "text": "Identify the people and objects visible in the video."},
+        {"id": "objects_people_p2", "text": "What people and objects can be seen in the video?"},
+        {"id": "objects_people_p3", "text": "Describe the people and objects shown throughout the video."}
+      ]
+    },
+    {
+      "key": "actions_interactions",
+      "display_name": "Actions and interactions",
+      "information_need": "actions and interactions",
+      "prompts": [
+        {"id": "actions_interactions_p1", "text": "Identify the actions and interactions visible in the video."},
+        {"id": "actions_interactions_p2", "text": "What actions and interactions can be seen in the video?"},
+        {"id": "actions_interactions_p3", "text": "Describe the actions and interactions shown throughout the video."}
+      ]
+    },
+    {
+      "key": "text_symbols",
+      "display_name": "Visible text and symbols",
+      "information_need": "text, numbers, and symbols",
+      "prompts": [
+        {"id": "text_symbols_p1", "text": "Identify the text, numbers, and symbols visible in the video."},
+        {"id": "text_symbols_p2", "text": "What text, numbers, and symbols can be seen in the video?"},
+        {"id": "text_symbols_p3", "text": "Describe the text, numbers, and symbols shown throughout the video."}
+      ]
+    },
+    {
+      "key": "spatial_relations",
+      "display_name": "Spatial relations",
+      "information_need": "locations and spatial relationships of entities",
+      "prompts": [
+        {"id": "spatial_relations_p1", "text": "Identify the locations and spatial relationships of entities visible in the video."},
+        {"id": "spatial_relations_p2", "text": "What locations and spatial relationships of entities can be seen in the video?"},
+        {"id": "spatial_relations_p3", "text": "Describe the locations and spatial relationships of entities shown throughout the video."}
+      ]
+    },
+    {
+      "key": "attributes_appearance",
+      "display_name": "Visual attributes",
+      "information_need": "visual attributes and appearance of entities",
+      "prompts": [
+        {"id": "attributes_appearance_p1", "text": "Identify the visual attributes and appearance of entities visible in the video."},
+        {"id": "attributes_appearance_p2", "text": "What visual attributes and appearance of entities can be seen in the video?"},
+        {"id": "attributes_appearance_p3", "text": "Describe the visual attributes and appearance of entities shown throughout the video."}
+      ]
+    },
+    {
+      "key": "changes_events",
+      "display_name": "Changes and events",
+      "information_need": "changes, events, and transitions over time",
+      "prompts": [
+        {"id": "changes_events_p1", "text": "Identify the changes, events, and transitions over time visible in the video."},
+        {"id": "changes_events_p2", "text": "What changes, events, and transitions over time can be seen in the video?"},
+        {"id": "changes_events_p3", "text": "Describe the changes, events, and transitions over time shown throughout the video."}
+      ]
+    }
+  ],
+  "uses_benchmark_questions_answers_labels_predictions_or_accuracy": false
+}

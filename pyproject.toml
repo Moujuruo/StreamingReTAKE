@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "streamingretake"
+version = "0.1.0"
+description = "StreamingReTAKE: Causal Evidence Budgeting for Streaming Video Understanding"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "matplotlib>=3.9",
+  "numpy>=2.0",
+  "pillow>=10.0",
+  "torch>=2.5",
+  "torchcodec>=0.6",
+  "transformers>=5.6",
+]
+
+[project.scripts]
+streamingretake-ovo = "streamingretake.ovo:main"
+streamingretake-ovo-score = "streamingretake.score:main"
+streamingretake-sb = "streamingretake.streamingbench_eval:main"
+streamingretake-sb-score = "streamingretake.streamingbench_score:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/streamingretake"]
+
+[tool.ruff]
+line-length = 120
