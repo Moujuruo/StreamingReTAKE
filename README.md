@@ -4,6 +4,7 @@
 </h2>
 <br />
 <div align="center">
+    <a href="https://arxiv.org/pdf/2612.39466v2"><img src="https://img.shields.io/badge/arXiv-2612.39466-b31b1b.svg" alt="arXiv"></a>
     <img src="https://img.shields.io/badge/Python-3.11+-green" alt="Python 3.11+">
     <img src="https://img.shields.io/badge/PyTorch-2.5+-orange" alt="PyTorch 2.5+">
 </div>
@@ -11,7 +12,7 @@
 
 ## :new: Updates
 
-- [12/2026] :fire: Code for **StreamingReTAKE** (Qwen3-VL-8B) released, including the streaming inference framework, 2-FPS benchmark evaluation (OVO-Bench and StreamingBench), wall-clock-paced real-time efficiency profiling, and motivation analysis scripts.
+- [12/2026] :fire: Code for **StreamingReTAKE** (Qwen3-VL-8B) released, including the streaming inference framework, 2-FPS benchmark evaluation (OVO-Bench and StreamingBench), wall-clock-paced real-time efficiency profiling, and motivation analysis scripts. arXiv version released.
 
 ## :rocket: StreamingReTAKE
 
